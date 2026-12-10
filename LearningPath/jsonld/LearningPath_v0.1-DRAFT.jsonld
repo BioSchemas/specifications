@@ -11,7 +11,7 @@
   },
   "@graph": [
     {
-      "@id": "path:LearningPath",
+      "@id": "bioschemasdrafts:LearningPath",
       "@type": "rdfs:Class",
       "rdfs:comment": "This is a first draft version of LearningPath.\nThis version is 0.1-DRAFT\nLearning paths are a structured sequence of learning activities, resources, and assessments designed to guide a learner from basic concepts to advanced skills.\nThese changes were prepared by Phil Reed.",
       "rdfs:label": "LearningPath",
