@@ -4,7 +4,10 @@
     "path": "https://discovery.biothings.io/ns/path/",
     "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
     "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
-    "bioschemas": "https://discovery.biothings.io/view/bioschemas/",
+    "bioschemas": "https://discovery.biothings.io/ns/bioschemas/",
+    "bioschemasdrafts": "https://discovery.biothings.io/ns/bioschemasdrafts/",
+    "bioschemastypes": "https://discovery.biothings.io/ns/bioschemastypes/",
+    "bioschemastypesdrafts": "https://discovery.biothings.io/ns/bioschemastypesdrafts/",
     "owl": "http://www.w3.org/2002/07/owl/"
   },
   "@graph": [
