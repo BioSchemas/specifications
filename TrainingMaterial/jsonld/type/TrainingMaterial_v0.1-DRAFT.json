@@ -1,0 +1,97 @@
+{
+  "@context": {
+    "schema": "http://schema.org/",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "owl": "http://www.w3.org/2002/07/owl/",
+    "bioschemastypes": "https://discovery.biothings.io/ns/bioschemastypes/",
+    "bioschemastypesdrafts": "https://discovery.biothings.io/ns/bioschemastypesdrafts/",
+    "dct": "http://purl.org/dc/terms/",
+    "@dateModified": "10/12/2026, 14:46:00"
+  },
+  "@graph": [
+    {
+      "@id": "bioschemastypesdrafts:TrainingMaterial",
+      "@type": "rdfs:Class",
+      "rdfs:comment": "A specification for describing training materials in life sciences. The Life Science Training Materials specification provides a way to describe bioscience training material on the World Wide Web. It defines a set of metadata and vocabularies, built on top of existing technologies and standards, that can be used to represent events in Web pages and applications. The goal of the specification is to make it easier to discover, exchange and integrate life science training material information across the Internet. Type version: 0.1-DRAFT",
+      "rdfs:label": "TrainingMaterial",
+      "rdfs:subClassOf": {
+        "@id": "schema:LearningResource"
+      },
+      "schemaVersion": [
+        "https://schema.org/docs/releases.html#v30.1"
+      ]
+    },
+    {
+      "@id": "bioschemastypesdrafts:applicationDomain",
+      "@type": "rdf:Property",
+      "rdfs:comment": "The discipline, area, or research domain to which this item aligns or belongs to.",
+      "rdfs:label": "applicationDomain",
+      "schema:domainIncludes": {
+        "@id": "bioschemastypesdrafts:TrainingMaterial"
+      },
+      "schema:rangeIncludes": [
+        {
+          "@id": "schema:Text"
+        },
+        {
+          "@id": "schema:DefinedTerm"
+        },
+        {
+          "@id": "schema:URL"
+        }
+      ]
+    },
+    {
+      "@id": "bioschemastypesdrafts:researchProject",
+      "@type": "rdf:Property",
+      "rdfs:comment": "Research project under which this item (e.g., course, training material) was produced.",
+      "rdfs:label": "researchProject",
+      "schema:domainIncludes": {
+        "@id": "bioschemastypesdrafts:TrainingMaterial"
+      },
+      "schema:rangeIncludes": [
+        {
+          "@id": "schema:ResearchProject"
+        }
+      ]
+    },
+    {
+      "@id": "bioschemastypesdrafts:contactPoint",
+      "@type": "rdf:Property",
+      "rdfs:comment": "A contact point for a creative work, person or organization. Note: property modified from schema to add new domains (e.g., TrainingMaterial) and an additional ranges (Person, URL, and Text --for backward compatibility).",
+      "rdfs:label": "contactPoint",
+      "schema:domainIncludes": {
+        "@id": "bioschemastypesdrafts:TrainingMaterial"
+      },
+      "schema:rangeIncludes": [
+        {
+          "@id": "schema:ContactPoint"
+        },
+        {
+          "@id": "schema:Person"
+        },
+        {
+          "@id": "schema:URL"
+        },
+        {
+          "@id": "schema:Text"
+        }
+      ]
+    },
+    {
+      "@id": "bioschemastypesdrafts:sourceRepository",
+      "@type": "rdf:Property",
+      "rdfs:comment": "Link to the repository used to host this item while in development. Similar to codeRepository but for all sort of creative works.",
+      "rdfs:label": "sourceRepository",
+      "schema:domainIncludes": {
+        "@id": "bioschemastypesdrafts:TrainingMaterial"
+      },
+      "schema:rangeIncludes": [
+        {
+          "@id": "schema:URL"
+        }
+      ]
+    }
+  ]
+}
